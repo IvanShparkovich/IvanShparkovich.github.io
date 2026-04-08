@@ -1,0 +1,82 @@
+.offer-banners {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+}
+.offer-banner {
+  border-radius: 26px; overflow: hidden; position: relative;
+  min-height: 310px; display: flex; flex-direction: column; justify-content: flex-end;
+  border: 1px solid rgba(255,255,255,0.09);
+  box-shadow: 0 18px 50px rgba(0,0,0,0.38);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+.offer-banner:hover { transform: translateY(-5px); box-shadow: 0 28px 70px rgba(0,0,0,0.5); }
+.banner-img {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center; opacity: 0.42;
+  transition: opacity 0.32s;
+}
+.offer-banner:hover .banner-img { opacity: 0.56; }
+.banner-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top,rgba(4,8,18,0.95) 0%,rgba(4,8,18,0.55) 50%,rgba(4,8,18,0.08) 100%);
+}
+.banner-content { position: relative; z-index: 2; padding: 22px; }
+.banner-badges { display: flex; gap: 7px; margin-bottom: 12px; flex-wrap: wrap; }
+.banner-badge {
+  display: inline-flex; align-items: center;
+  padding: 5px 11px; border-radius: 999px; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.04em; text-transform: uppercase;
+  border: 1px solid rgba(255,255,255,0.18); background: rgba(255,255,255,0.09);
+  color: #e8f2ff; backdrop-filter: blur(8px);
+}
+.banner-title { font-size: 21px; font-weight: 700; line-height: 1.22; letter-spacing: -0.02em; margin-bottom: 9px; }
+.banner-text { color: rgba(195,210,240,0.88); font-size: 14px; line-height: 1.58; margin-bottom: 18px; }
+.banner-cta {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 11px 20px; border-radius: 12px; border: none;
+  font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit;
+  transition: transform 0.2s, opacity 0.2s;
+}
+.banner-cta:hover { transform: translateX(4px); opacity: 0.88; }
+
+/* МУЖСКИЕ ТЕМЫ */
+.bm-casino   { background: linear-gradient(155deg,#180a06 0%,#2d1308 100%); }
+.bm-casino   .banner-badge:first-child { background:rgba(255,165,0,.16);border-color:rgba(255,165,0,.32);color:#ffd580; }
+.bm-casino   .banner-cta { background: linear-gradient(135deg,#c04800,#ff8c00); color:#fff; }
+.bm-aurora   { background: linear-gradient(155deg,#020d1a 0%,#04203e 100%); }
+.bm-aurora   .banner-badge:first-child { background:rgba(0,210,140,.15);border-color:rgba(0,210,140,.28);color:#60ffc0; }
+.bm-aurora   .banner-cta { background: linear-gradient(135deg,#006b48,#00c882); color:#fff; }
+.bm-fishing  { background: linear-gradient(155deg,#061626 0%,#0c2c44 100%); }
+.bm-fishing  .banner-badge:first-child { background:rgba(65,135,210,.16);border-color:rgba(65,135,210,.28);color:#80c8ff; }
+.bm-fishing  .banner-cta { background: linear-gradient(135deg,#1255a0,#42a5f5); color:#fff; }
+.bm-hiking   { background: linear-gradient(155deg,#060e08 0%,#0d2014 100%); }
+.bm-hiking   .banner-badge:first-child { background:rgba(48,148,75,.17);border-color:rgba(48,148,75,.28);color:#78e898; }
+.bm-hiking   .banner-cta { background: linear-gradient(135deg,#256828,#5cb85c); color:#fff; }
+.bm-football { background: linear-gradient(155deg,#050d06 0%,#091f0c 100%); }
+.bm-football .banner-badge:first-child { background:rgba(108,190,0,.16);border-color:rgba(108,190,0,.28);color:#c6f040; }
+.bm-football .banner-cta { background: linear-gradient(135deg,#4a7a00,#a8d520); color:#fff; }
+.bm-sauna    { background: linear-gradient(155deg,#190a08 0%,#2e1608 100%); }
+.bm-sauna    .banner-badge:first-child { background:rgba(220,85,20,.17);border-color:rgba(220,85,20,.30);color:#ffb080; }
+.bm-sauna    .banner-cta { background: linear-gradient(135deg,#a82c0e,#f06030); color:#fff; }
+
+/* ЖЕНСКИЕ ТЕМЫ */
+.bf-spa      { background: linear-gradient(155deg,#130820 0%,#22103a 100%); }
+.bf-spa      .banner-badge:first-child { background:rgba(178,115,230,.16);border-color:rgba(178,115,230,.28);color:#d4a8ff; }
+.bf-spa      .banner-cta { background: linear-gradient(135deg,#7218a0,#c878e8); color:#fff; }
+.bf-sunset   { background: linear-gradient(155deg,#190a08 0%,#2e1508 100%); }
+.bf-sunset   .banner-badge:first-child { background:rgba(255,125,35,.16);border-color:rgba(255,125,35,.28);color:#ffb068; }
+.bf-sunset   .banner-cta { background: linear-gradient(135deg,#b83e00,#f07830); color:#fff; }
+.bf-sea      { background: linear-gradient(155deg,#030f1c 0%,#062538 100%); }
+.bf-sea      .banner-badge:first-child { background:rgba(0,185,168,.16);border-color:rgba(0,185,168,.28);color:#60f0e0; }
+.bf-sea      .banner-cta { background: linear-gradient(135deg,#00625a,#1ec8c8); color:#fff; }
+.bf-sochi    { background: linear-gradient(155deg,#070c1a 0%,#101a32 100%); }
+.bf-sochi    .banner-badge:first-child { background:rgba(95,110,235,.17);border-color:rgba(95,110,235,.28);color:#acb8ff; }
+.bf-sochi    .banner-cta { background: linear-gradient(135deg,#2c3a9e,#7080d0); color:#fff; }
+.bf-aquapark { background: linear-gradient(155deg,#030e22 0%,#061c3c 100%); }
+.bf-aquapark .banner-badge:first-child { background:rgba(0,158,230,.16);border-color:rgba(0,158,230,.28);color:#78d0ff; }
+.bf-aquapark .banner-cta { background: linear-gradient(135deg,#0268a8,#28b6f6); color:#fff; }
+.bf-hermitage { background: linear-gradient(155deg,#110e04 0%,#201c08 100%); }
+.bf-hermitage .banner-badge:first-child { background:rgba(200,158,25,.17);border-color:rgba(200,158,25,.30);color:#ffe070; }
+.bf-hermitage .banner-cta { background: linear-gradient(135deg,#9a7200,#ffd030); color:#1a1000; }
+
